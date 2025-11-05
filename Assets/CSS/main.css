@@ -1,0 +1,272 @@
+/* IMPORTS "GOOGLE FONTS" (HEADINGS & CONTENT)*/
+
+html {
+    scroll-behavior: smooth ;
+}
+:root {
+--background: #cccccc;
+--dark-red: #990000;
+--light-red: #cc0000;
+--dark-gray: #222222;
+--primary: #444444;
+--light-gray:#999999;
+font-family: sans-serif;
+
+}
+.link {
+    text-decoration: none;
+}
+.list {
+    list-style: none;
+}
+.uppercase {
+    text-transform: uppercase;
+}
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background-color: var(--background);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: var(--dark-gray);
+}
+
+/* ========= HEADER ========= */
+
+body > header {
+    position: relative;
+}
+
+
+.backgraundhead {
+    display: block;
+    width: 100%;
+
+}
+
+.logo {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    bottom: 0;
+    left: 25.3vw;
+    font-size: 8vw;
+    font-weight: 400;
+    line-height: 1.17;
+    color: var(--dark-red);
+}
+
+.header-logo {
+    color: #cccccc;
+}
+
+/* ========= NAVIGATION ========= */
+
+body > nav {
+    position: relative;
+}
+
+.backg-nav {
+    display: block;
+    width: 100%;
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1),
+        0 8px 10px -6px rgb(0 0 0 / 0.1);
+} 
+
+body > nav > ul > {
+    bottom: 0;
+}
+
+.header-nav-item {
+    position: absolute;
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 5px;
+    gap: 10px;
+    right: 0;
+    bottom: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.nav-list {
+    font-size: 2vw;
+    cursor: pointer;
+    color: var(--background);
+    transition: background-color 0.5s ease;
+    padding: 5px;
+    text-decoration: none;
+}
+
+.nav-list:hover{
+    background-color: var(--dark-red);
+    align-items: center;
+}
+
+/* ========= MAIN CONTENT ========= */
+
+main {
+    color:var(--dark-gray);
+    padding: 1rem;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    width: 100%;
+    margin: 20px auto;
+    margin-bottom: 50px;
+}
+
+/* ========= BLOK ELEMENT ========= */
+
+.intro {
+    grid-column: 1 / -1;
+    text-align: justify;
+}
+
+.intro h1,
+.intro h2 {
+    display: inline-block;
+    width: 100%;
+    margin: 0;
+}
+
+.intro h1 {
+    font-size: 9vw;
+    font-weight: 300;
+    margin: 0 0 5px;
+}
+
+.intro h2 {
+    font-size: 5vw;
+    font-weight: 300;
+    margin-bottom: 20px;
+    margin-top: 0;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+h3 {
+    font-size: 5vw;
+    font-weight: 400;
+    color: var(--dark-red);
+    margin: 20px 0 15px;
+}
+
+p {
+    font-size: 4vw;
+    overflow-wrap: break-word;
+}
+
+.read-more {
+    color: var(--dark-red);
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+#element > div > a {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* ========= BLOK DISPLAY ========= */
+
+#display > div > a {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.display-img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* ========= BLOK POSITIONING ========= */
+
+#positioning {
+    display:block;
+}
+
+#positioning > div > a {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.container-img {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+}
+
+.container-img img {
+    display: flex;
+    width: 45vw;
+    height: 35vw;
+    justify-content: space-between;
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1),
+                0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+/* 
+.position-list {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+}
+
+.position-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 50%;
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1),
+    0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+.position-item img {
+    width: 100%;
+    height: auto;
+} */
+
+/* ========= FOOTER ========= */
+
+footer {
+    margin-bottom: 0;
+    position: relative;
+}
+
+.backgraund-foot {
+    width: 100%;
+    background-color: var(--dark-gray);
+    padding: 80px 0;
+}
+
+.logo-footer {
+    position: absolute;
+    bottom: 2rem;
+    right: 4vw;
+    font-size: 6vw;
+    font-weight: 400;
+    color: var(--dark-red);
+    line-height: 1;
+}

@@ -1,0 +1,55 @@
+
+/* ========= min-width: 768px ========= */
+/* ===== Десктоп (планшет и выше) ===== */
+@media screen and (min-width: 768px) {
+
+    .container {
+        max-width: 768px;
+        padding-right: 16px;
+        margin: 0 auto;
+    }
+    .position-list {
+        flex-direction: row;
+        /* карточки в линию */
+        flex-wrap: wrap;
+        gap: 20px 0px;
+        justify-content: space-between;
+    }
+}
+/* ========= min-width: 1158px ========= */
+/* ===== Большие экраны (десктопы) ===== */
+@media screen and (min-width: 1158px) {
+    .container {
+        max-width: 1158px;
+        padding-right: 20px;
+
+    }
+    .content {
+        grid-template-columns: 1fr 1fr;
+        /* две колонки */
+    }
+    .intro {
+        grid-column: 1 / -1;
+        /* вступление занимает всю ширину */
+    }
+    .container-img {
+        display:flex;
+        flex-wrap: nowrap;
+    }
+    .container-img img {
+        flex-direction: row;
+        justify-content: space-between;
+        width: 20vw;
+        height: 15vw;
+    }
+    /* #positioning.content {
+        display: flex;
+        flex-direction: column;
+    }
+    .position-list {
+        flex-direction: row;
+        /* карточки в линию */
+        /* flex-wrap: wrap;
+        justify-content: space-between;
+    }  */
+}
